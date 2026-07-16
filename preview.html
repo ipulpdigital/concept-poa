@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concept Modern Living | Internal Digital Marketing Execution Plan</title>
+<style>
+:root{
+  --bg:#f3f5f7;--surface:#fff;--ink:#111827;--muted:#667085;--line:#e5e7eb;
+  --navy:#102a43;--blue:#175cd3;--cyan:#0ea5e9;--green:#12b76a;--gold:#f59e0b;
+  --red:#ef4444;--violet:#7c3aed;--softblue:#eff6ff;--softgreen:#ecfdf3;
+  --softgold:#fffbeb;--softred:#fef2f2;--softviolet:#f5f3ff;--radius:20px;
+  --shadow:0 15px 40px rgba(16,24,40,.08)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:linear-gradient(180deg,#eef4ff 0,#f7f8fa 320px,var(--bg) 100%);
+  color:var(--ink);line-height:1.55
+}
+.container{width:min(1240px,94%);margin:auto}
+.topbar{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);
+  backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,231,235,.85)
+}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.brand{display:flex;gap:12px;align-items:center;font-weight:800;color:var(--navy)}
+.brandmark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;display:grid;place-items:center}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:700;margin-left:18px}
+.nav a:hover{color:var(--blue)}
+.hero{padding:72px 0 46px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+.eyebrow{display:inline-block;padding:7px 11px;border-radius:999px;background:var(--softblue);border:1px solid #bfdbfe;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(42px,5.5vw,72px);line-height:1.02;letter-spacing:-2px;margin:18px 0}
+h2{font-size:32px;letter-spacing:-.8px;margin:0 0 8px}
+h3{margin:0 0 8px}
+p{margin:0}
+.lead{font-size:18px;color:var(--muted);max-width:780px}
+.hero-card{background:linear-gradient(145deg,#0b1220,#102a43);color:#fff;border-radius:28px;padding:30px;box-shadow:0 24px 60px rgba(16,42,67,.25)}
+.hero-card p{color:#d0d5dd}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.stat{padding:16px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.stat strong{display:block;font-size:25px}
+.stat span{font-size:12px;color:#d0d5dd}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{padding:12px 17px;border-radius:11px;text-decoration:none;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.secondary{background:#fff;border:1px solid var(--line);color:var(--navy)}
+section{padding:34px 0}
+.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:22px}
+.section-head p{color:var(--muted);max-width:670px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pillar .icon{width:45px;height:45px;border-radius:13px;background:var(--softblue);color:var(--blue);display:grid;place-items:center;font-weight:900}
+.pillar p,.muted{color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.flow .step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;position:relative;min-height:130px}
+.flow .step:not(:last-child):after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;z-index:2}
+.flow small{color:var(--blue);font-weight:900}
+.flow h4{margin:7px 0}
+.flow p{font-size:13px;color:var(--muted)}
+.weekboard{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.week{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.week h3{font-size:18px}
+.week .day{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.week .day strong{display:block;color:var(--navy);font-size:13px}
+.week .day span{color:var(--muted);font-size:13px}
+.shoot-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.checklist{margin:0;padding-left:19px;color:var(--muted)}
+.checklist li{margin:5px 0}
+.tag{display:inline-block;font-size:11px;font-weight:900;border-radius:999px;padding:5px 9px;margin-bottom:8px}
+.blue{background:var(--softblue);color:var(--blue)}
+.green{background:var(--softgreen);color:var(--green)}
+.gold{background:var(--softgold);color:var(--gold)}
+.red{background:var(--softred);color:var(--red)}
+.violet{background:var(--softviolet);color:var(--violet)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
+th{background:#f9fafb;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:11px;font-weight:800}
+.status-plan{background:var(--softblue);color:var(--blue)}
+.status-doing{background:var(--softgold);color:#b45309}
+.status-done{background:var(--softgreen);color:var(--green)}
+.role-card h4{margin:0 0 6px}
+.role-card p{font-size:13px;color:var(--muted)}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px}
+.kpi strong{display:block;font-size:24px}
+.kpi span{color:var(--muted);font-size:12px}
+.month{display:grid;grid-template-columns:170px 1fr;gap:18px;margin-bottom:24px}
+.month-label{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:20px;padding:22px;height:max-content;position:sticky;top:90px}
+.month-label .num{font-size:42px;font-weight:900;line-height:1}
+.month-label span{display:block;color:#d0d5dd;margin-top:8px}
+.task-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.task{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px}
+.task ul{padding-left:18px;margin:7px 0 0;color:var(--muted)}
+.task li{margin:4px 0}
+.note{background:linear-gradient(135deg,#0b1220,#102a43);color:#fff;border-radius:24px;padding:28px}
+.note p{color:#d0d5dd}
+footer{padding:45px 0 60px;color:var(--muted);font-size:13px}
+@media(max-width:980px){
+  .hero-grid,.grid-3,.grid-4,.weekboard,.flow{grid-template-columns:1fr 1fr}
+  .month{grid-template-columns:1fr}.month-label{position:static}
+  .task-grid,.shoot-grid,.grid-2{grid-template-columns:1fr}
+  .flow .step:after{display:none!important}
+  .nav nav{display:none}
+}
+@media(max-width:600px){
+  .hero-grid,.grid-3,.grid-4,.weekboard,.flow{grid-template-columns:1fr}
+  h1{font-size:44px}.section-head{display:block}.section-head p{margin-top:10px}
+}
+@media print{
+  .topbar,.actions{display:none!important}
+  body{background:#fff}
+  .card,.hero-card{box-shadow:none}
+  section,.month,.week,.task{break-inside:avoid}
+  .month-label{position:static}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <div class="brand"><div class="brandmark">CML</div><div>Concept Modern Living — Internal Execution Plan</div></div>
+    <nav>
+      <a href="#weekly">Weekly Plan</a>
+      <a href="#shoots">Shoots</a>
+      <a href="#social">Social</a>
+      <a href="#roadmap">90 Days</a>
+      <a href="#roles">Roles</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Internal Team Operating Document</span>
+      <h1>Detailed Digital Marketing & Content Execution Plan</h1>
+      <p class="lead">A practical internal roadmap for project shoots, content production, social media publishing, Google Business Profile, SEO, GEO, lead generation, review management, reporting, and business-growth tracking.</p>
+      <div class="actions">
+        <a class="btn primary" href="#weekly">Start with Weekly Workflow</a>
+        <a class="btn secondary" href="javascript:window.print()">Print / Save as PDF</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <span class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15);color:#fff">Core Operating Targets</span>
+      <h2 style="margin-top:15px">Consistency, quality and measurable business outcomes</h2>
+      <p>The internal team will work on fixed weekly activity targets with a single approval workflow and clear accountability.</p>
+      <div class="statgrid">
+        <div class="stat"><strong>2</strong><span>Project visits per week</span></div>
+        <div class="stat"><strong>8+</strong><span>Project visits per month</span></div>
+        <div class="stat"><strong>3</strong><span>Core social platforms</span></div>
+        <div class="stat"><strong>90 Days</strong><span>Foundation to optimization</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Operating Model</span><h2>How the internal team will function</h2></div>
+      <p>Every project visit will be treated as a content-production opportunity. All outputs will move through planning, production, approval, publishing, promotion, lead tracking, and reporting.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><small>01</small><h4>Plan</h4><p>Project selection, scripts, shot list, client permissions, logistics.</p></div>
+      <div class="step"><small>02</small><h4>Shoot</h4><p>Photography, reels, walkthrough, client video, team clips.</p></div>
+      <div class="step"><small>03</small><h4>Produce</h4><p>Editing, graphics, captions, case study, thumbnails.</p></div>
+      <div class="step"><small>04</small><h4>Approve</h4><p>Single internal review and client approval wherever needed.</p></div>
+      <div class="step"><small>05</small><h4>Publish</h4><p>Facebook, Instagram, LinkedIn, Google Business and website.</p></div>
+      <div class="step"><small>06</small><h4>Measure</h4><p>Reach, enquiries, CPL, consultation, site visit and closure tracking.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="weekly">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Weekly Execution</span><h2>Recommended weekly operating calendar</h2></div>
+      <p>This calendar assumes two completed-project visits per week. The actual shoot days can be changed based on project and client availability.</p>
+    </div>
+    <div class="weekboard">
+      <div class="week">
+        <span class="tag blue">Monday</span>
+        <h3>Planning & Review</h3>
+        <div class="day"><strong>Weekly Performance Review</strong><span>Review previous week’s content, enquiries, ads, rankings and pending work.</span></div>
+        <div class="day"><strong>Content Calendar Lock</strong><span>Finalize posts, reels, stories and LinkedIn content for the week.</span></div>
+        <div class="day"><strong>Shoot Preparation</strong><span>Confirm project, client permission, shot list, script and travel schedule.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag green">Tuesday</span>
+        <h3>Project Visit 1</h3>
+        <div class="day"><strong>Completed Project Shoot</strong><span>Photography, walkthrough, detail shots, before/after, client testimonial.</span></div>
+        <div class="day"><strong>Immediate Asset Backup</strong><span>Rename, organize, upload and back up all raw footage and photographs.</span></div>
+        <div class="day"><strong>GBP Story Update</strong><span>Publish one live or same-day project update where appropriate.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag gold">Wednesday</span>
+        <h3>Editing & Search Work</h3>
+        <div class="day"><strong>Video Editing</strong><span>Create primary reel, short clips, walkthrough and testimonial cut.</span></div>
+        <div class="day"><strong>SEO / GEO Work</strong><span>Optimize service/location pages, FAQs, project content and schema.</span></div>
+        <div class="day"><strong>Social Publishing</strong><span>Publish educational or project-led content as per calendar.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag violet">Thursday</span>
+        <h3>Project Visit 2</h3>
+        <div class="day"><strong>Second Project Shoot</strong><span>Capture a different project category or location whenever possible.</span></div>
+        <div class="day"><strong>Client Video</strong><span>Capture testimonial, handover reaction, or “why we chose CML” content.</span></div>
+        <div class="day"><strong>Team/Founder Content</strong><span>Record expert tips, design explanation, materials or planning advice.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag red">Friday</span>
+        <h3>Production & Campaigns</h3>
+        <div class="day"><strong>Creative Completion</strong><span>Finalize reels, carousels, thumbnails, captions and case studies.</span></div>
+        <div class="day"><strong>Ads Optimization</strong><span>Review Google and Meta campaigns, lead quality and budget allocation.</span></div>
+        <div class="day"><strong>Review Requests</strong><span>Send review requests to eligible clients and respond to new reviews.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag blue">Saturday</span>
+        <h3>Publishing & Reporting</h3>
+        <div class="day"><strong>Weekend Publishing</strong><span>Publish high-performing lifestyle, transformation or testimonial content.</span></div>
+        <div class="day"><strong>Lead Status Update</strong><span>Update enquiry, consultation, site visit and proposal status.</span></div>
+        <div class="day"><strong>Weekly Internal Report</strong><span>Record completed tasks, delays, results and next-week priorities.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag green">Daily</span>
+        <h3>Ongoing Tasks</h3>
+        <div class="day"><strong>Stories & Engagement</strong><span>Post stories, reply to comments and monitor messages.</span></div>
+        <div class="day"><strong>Lead Response</strong><span>Ensure all leads are acknowledged and assigned quickly.</span></div>
+        <div class="day"><strong>Review Monitoring</strong><span>Track Google reviews, comments and online brand mentions.</span></div>
+      </div>
+      <div class="week">
+        <span class="tag gold">Monthly</span>
+        <h3>Management Review</h3>
+        <div class="day"><strong>Monthly Strategy Meeting</strong><span>Review brand growth, lead quality, conversion performance and next priorities.</span></div>
+        <div class="day"><strong>Content Bank Audit</strong><span>Check available projects, pending edits and future shoot requirements.</span></div>
+        <div class="day"><strong>Budget Review</strong><span>Review ad spend, CPL and campaign scaling decisions.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shoots">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Project Shoot SOP</span><h2>Two project visits per week — complete operating checklist</h2></div>
+      <p>Each project visit should produce enough content for portfolio, social media, Google Business, website, ads, case studies and sales support.</p>
+    </div>
+    <div class="shoot-grid">
+      <div class="card">
+        <span class="tag blue">Before the Visit</span>
+        <h3>Pre-Shoot Preparation</h3>
+        <ul class="checklist">
+          <li>Select the project based on quality, category, location and visual potential.</li>
+          <li>Take written or recorded client permission for photography and video.</li>
+          <li>Confirm date, time, natural light conditions and property readiness.</li>
+          <li>Prepare shot list: exterior, entrance, living, bedroom, kitchen, washroom, lighting, storage, materials and details.</li>
+          <li>Prepare reel concepts and hook lines in advance.</li>
+          <li>Prepare testimonial questions for the client.</li>
+          <li>Check camera, mobile, gimbal, microphone, lights, batteries and storage.</li>
+          <li>Assign team members for video, photography, direction and coordination.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag green">During the Visit</span>
+        <h3>Mandatory Capture List</h3>
+        <ul class="checklist">
+          <li>Wide horizontal photographs for website and portfolio.</li>
+          <li>Vertical photographs and videos for reels and stories.</li>
+          <li>Cinematic entrance-to-room walkthrough.</li>
+          <li>Detail shots of lighting, textures, finishes, joinery and furniture.</li>
+          <li>Before/after or 3D-versus-final comparison where available.</li>
+          <li>Client testimonial in clear audio.</li>
+          <li>Designer or founder explaining design intent and challenges.</li>
+          <li>Team-at-work and behind-the-scenes footage.</li>
+          <li>Location and exterior establishing shots.</li>
+          <li>At least 3 separate reel concepts per visit.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag gold">After the Visit</span>
+        <h3>Asset Handling</h3>
+        <ul class="checklist">
+          <li>Back up all raw footage on the same day.</li>
+          <li>Create folders by project name, date and content type.</li>
+          <li>Shortlist hero photographs and premium shots.</li>
+          <li>Mark reel clips, testimonial clips and website footage.</li>
+          <li>Prepare project facts: location, scope, area, style, duration, materials and challenges.</li>
+          <li>Create edit list and assign deadlines.</li>
+          <li>Record whether client approval is required before publishing.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag violet">Expected Output per Visit</span>
+        <h3>Minimum Content Deliverables</h3>
+        <ul class="checklist">
+          <li>25–40 edited photographs.</li>
+          <li>2–3 high-quality reels.</li>
+          <li>1 cinematic walkthrough or project film.</li>
+          <li>1 client testimonial video where available.</li>
+          <li>1 carousel post.</li>
+          <li>5–10 story assets.</li>
+          <li>1 Google Business Profile post.</li>
+          <li>1 LinkedIn project showcase.</li>
+          <li>1 website case study draft.</li>
+          <li>1 ad-ready creative variation.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="social">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Social Media Planning</span><h2>Platform-wise content system</h2></div>
+      <p>The content mix should balance brand authority, project proof, educational value, client trust and lead generation.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card pillar">
+        <div class="icon">IG</div>
+        <h3>Instagram</h3>
+        <ul class="checklist">
+          <li>3–4 reels per week</li>
+          <li>2 carousel/static posts per week</li>
+          <li>Daily stories</li>
+          <li>Project transformations</li>
+          <li>Client testimonials</li>
+          <li>Design tips and material education</li>
+          <li>Founder and designer videos</li>
+          <li>Lead campaign creatives</li>
+        </ul>
+      </div>
+      <div class="card pillar">
+        <div class="icon">FB</div>
+        <h3>Facebook</h3>
+        <ul class="checklist">
+          <li>Cross-post key reels and project videos</li>
+          <li>Project albums</li>
+          <li>Client stories and reviews</li>
+          <li>Longer captions and educational posts</li>
+          <li>Local audience engagement</li>
+          <li>Lead and WhatsApp campaigns</li>
+          <li>Remarketing audiences</li>
+        </ul>
+      </div>
+      <div class="card pillar">
+        <div class="icon">IN</div>
+        <h3>LinkedIn</h3>
+        <ul class="checklist">
+          <li>2 posts per week</li>
+          <li>Commercial project case studies</li>
+          <li>Founder insights and thought leadership</li>
+          <li>Industry trends and professional tips</li>
+          <li>Company milestones and team features</li>
+          <li>Builder, architect and corporate networking</li>
+          <li>B2B lead support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Monthly Social Content Mix</span><h2>Recommended recurring content categories</h2></div>
+    </div>
+    <div class="card">
+      <table>
+        <thead><tr><th>Content Category</th><th>Purpose</th><th>Monthly Target</th><th>Primary Platforms</th></tr></thead>
+        <tbody>
+          <tr><td>Completed Project Reels</td><td>Portfolio and visual proof</td><td>8–10</td><td>Instagram, Facebook</td></tr>
+          <tr><td>Client Testimonial Reels</td><td>Trust and reputation</td><td>2–4</td><td>Instagram, Facebook, LinkedIn</td></tr>
+          <tr><td>Design Tips / Educational Reels</td><td>Expert positioning</td><td>4–6</td><td>Instagram, Facebook</td></tr>
+          <tr><td>Founder / Designer Videos</td><td>Personal branding and authority</td><td>2–4</td><td>Instagram, LinkedIn</td></tr>
+          <tr><td>Carousel Posts</td><td>Education, saves and sharing</td><td>6–8</td><td>Instagram, LinkedIn</td></tr>
+          <tr><td>Static / Brand Posts</td><td>Consistency and announcements</td><td>4–6</td><td>All platforms</td></tr>
+          <tr><td>Stories</td><td>Daily engagement and behind-the-scenes</td><td>Daily</td><td>Instagram, Facebook</td></tr>
+          <tr><td>LinkedIn Case Studies</td><td>B2B authority</td><td>4</td><td>LinkedIn</td></tr>
+          <tr><td>Google Business Posts</td><td>Local visibility</td><td>4–8</td><td>Google Business Profile</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid-2">
+      <div class="card">
+        <span class="tag gold">SEO + Local SEO</span>
+        <h3>Ongoing Search Activities</h3>
+        <ul class="checklist">
+          <li>Keyword mapping by service and location.</li>
+          <li>Service-page content optimization.</li>
+          <li>Location-page development.</li>
+          <li>Image SEO and project page optimization.</li>
+          <li>Technical SEO checks and indexing.</li>
+          <li>Internal linking and schema markup.</li>
+          <li>Local citations and directory consistency.</li>
+          <li>Monthly ranking and traffic review.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag violet">GEO</span>
+        <h3>Generative Engine Optimization</h3>
+        <ul class="checklist">
+          <li>Create clear service and location FAQs.</li>
+          <li>Publish expert-led, factual and structured content.</li>
+          <li>Strengthen business entity consistency online.</li>
+          <li>Use project facts, expertise and case studies.</li>
+          <li>Implement suitable structured data.</li>
+          <li>Build citations and authoritative mentions.</li>
+          <li>Improve founder/team expertise signals.</li>
+          <li>Monitor AI search visibility manually.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag blue">Google Business Profile</span>
+        <h3>Weekly GBP Activities</h3>
+        <ul class="checklist">
+          <li>Publish project updates and offers.</li>
+          <li>Upload fresh photographs and videos.</li>
+          <li>Maintain services, areas and business details.</li>
+          <li>Answer customer questions.</li>
+          <li>Respond to all reviews professionally.</li>
+          <li>Track calls, direction requests and website clicks.</li>
+          <li>Use project-specific and local keywords naturally.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag green">Review Management</span>
+        <h3>Reputation Workflow</h3>
+        <ul class="checklist">
+          <li>Identify eligible clients after handover or milestone completion.</li>
+          <li>Send personalized review request and QR link.</li>
+          <li>Follow up once politely.</li>
+          <li>Reply to positive and negative reviews.</li>
+          <li>Convert strong reviews into social creatives.</li>
+          <li>Maintain review log and monthly target.</li>
+          <li>Escalate reputation risks internally.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">90-Day Internal Roadmap</span><h2>Month-wise execution plan</h2></div>
+    </div>
+
+    <div class="month">
+      <div class="month-label"><div class="num">01</div><strong>Month One</strong><span>Foundation, portfolio and organic visibility</span></div>
+      <div class="task-grid">
+        <div class="task"><span class="tag blue">Shoots</span><h3>Project Documentation</h3><ul><li>2 visits per week</li><li>Minimum 8 visits per month</li><li>Create project-wise asset library</li><li>Capture testimonials and founder videos</li></ul></div>
+        <div class="task"><span class="tag green">Social</span><h3>Content Launch</h3><ul><li>Finalize social strategy and content pillars</li><li>Start regular publishing</li><li>Create monthly calendar</li><li>Optimize Facebook, Instagram and LinkedIn</li></ul></div>
+        <div class="task"><span class="tag gold">Search</span><h3>SEO, GEO & GBP</h3><ul><li>Website and local SEO audit</li><li>GBP optimization</li><li>Schema and FAQ planning</li><li>Keyword and competitor baseline</li></ul></div>
+        <div class="task"><span class="tag violet">Systems</span><h3>Tracking & Reporting</h3><ul><li>Analytics and conversion setup</li><li>Lead tracking sheet or CRM flow</li><li>Review management process</li><li>Monthly baseline dashboard</li></ul></div>
+      </div>
+    </div>
+
+    <div class="month">
+      <div class="month-label" style="background:linear-gradient(135deg,#0b7a53,#12b76a)"><div class="num">02</div><strong>Month Two</strong><span>Lead generation begins</span></div>
+      <div class="task-grid">
+        <div class="task"><span class="tag blue">Campaigns</span><h3>Google Ads</h3><ul><li>Launch high-intent search campaigns</li><li>Call, form and WhatsApp tracking</li><li>Location and service segmentation</li><li>Negative keyword management</li></ul></div>
+        <div class="task"><span class="tag green">Campaigns</span><h3>Meta Ads</h3><ul><li>Lead and WhatsApp campaigns</li><li>Project-based creative testing</li><li>Audience testing</li><li>Retargeting audience setup</li></ul></div>
+        <div class="task"><span class="tag gold">Content</span><h3>Authority Building</h3><ul><li>Case studies and testimonials</li><li>Educational content</li><li>Founder-led videos</li><li>Project transformation reels</li></ul></div>
+        <div class="task"><span class="tag violet">Conversion</span><h3>Lead Handling</h3><ul><li>Lead qualification process</li><li>Response-time monitoring</li><li>Consultation and site-visit tracking</li><li>Weekly lead quality review</li></ul></div>
+      </div>
+    </div>
+
+    <div class="month">
+      <div class="month-label" style="background:linear-gradient(135deg,#b45309,#f59e0b)"><div class="num">03</div><strong>Month Three</strong><span>Optimization and scaling</span></div>
+      <div class="task-grid">
+        <div class="task"><span class="tag blue">Optimization</span><h3>Campaign Improvement</h3><ul><li>Scale winning ads</li><li>Pause low-quality sources</li><li>Improve CPL and lead quality</li><li>Refine locations and keywords</li></ul></div>
+        <div class="task"><span class="tag green">Remarketing</span><h3>Warm Audience Conversion</h3><ul><li>Website visitor retargeting</li><li>Video viewer audiences</li><li>Review and testimonial ads</li><li>Consultation reminder campaigns</li></ul></div>
+        <div class="task"><span class="tag gold">Organic</span><h3>Authority Expansion</h3><ul><li>New service/location content</li><li>More project case studies</li><li>Backlinks and local citations</li><li>AI-search content improvement</li></ul></div>
+        <div class="task"><span class="tag violet">Management</span><h3>90-Day Review</h3><ul><li>Channel-wise performance review</li><li>Lead-to-site-visit analysis</li><li>Project closure attribution</li><li>Quarter-two growth plan</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Roles & Accountability</span><h2>Recommended internal team responsibility matrix</h2></div>
+      <p>Names can be added later. This structure keeps ownership clear and supports a single approval process.</p>
+    </div>
+    <div class="grid-4">
+      <div class="card role-card"><span class="tag blue">Account Lead</span><h4>Strategy & Client Coordination</h4><p>Monthly planning, client communication, approvals, timelines, escalation and business review.</p></div>
+      <div class="card role-card"><span class="tag green">Content Lead</span><h4>Content Planning</h4><p>Content calendar, scripts, captions, project stories, case studies and content briefs.</p></div>
+      <div class="card role-card"><span class="tag gold">Production Team</span><h4>Shoot & Editing</h4><p>Photography, videography, reels, walkthroughs, graphics, thumbnails and asset management.</p></div>
+      <div class="card role-card"><span class="tag violet">Digital Lead</span><h4>Publishing & Growth</h4><p>Social publishing, SEO, GEO, GBP, ads, analytics, reporting and lead tracking.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Approval Workflow</span><h2>Single approval process</h2></div>
+    </div>
+    <div class="card">
+      <table>
+        <thead><tr><th>Stage</th><th>Owner</th><th>Required Action</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Content Planning</td><td>Content Lead</td><td>Prepare weekly calendar, scripts and shoot brief</td><td><span class="badge status-plan">Planned</span></td></tr>
+          <tr><td>Production</td><td>Shoot / Edit Team</td><td>Create content as per approved brief</td><td><span class="badge status-doing">In Progress</span></td></tr>
+          <tr><td>Internal Review</td><td>Account Lead</td><td>Check quality, brand tone, facts and CTA</td><td><span class="badge status-plan">Review</span></td></tr>
+          <tr><td>Client Approval</td><td>Client SPOC</td><td>Approve only sensitive, testimonial or project-specific content</td><td><span class="badge status-plan">As Required</span></td></tr>
+          <tr><td>Publishing</td><td>Digital Team</td><td>Publish as per calendar and platform format</td><td><span class="badge status-done">Approved</span></td></tr>
+          <tr><td>Reporting</td><td>Digital Lead</td><td>Update results and next actions</td><td><span class="badge status-done">Weekly / Monthly</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Performance Management</span><h2>Internal KPIs</h2></div>
+    </div>
+    <div class="grid-4">
+      <div class="kpi"><strong>8+</strong><span>Project visits per month</span></div>
+      <div class="kpi"><strong>12–16</strong><span>Reels per month</span></div>
+      <div class="kpi"><strong>6–8</strong><span>Carousels per month</span></div>
+      <div class="kpi"><strong>Daily</strong><span>Stories and engagement</span></div>
+      <div class="kpi"><strong>4–8</strong><span>Google Business posts</span></div>
+      <div class="kpi"><strong>100%</strong><span>Reviews responded to</span></div>
+      <div class="kpi"><strong>&lt; 1 day</strong><span>Internal lead assignment target</span></div>
+      <div class="kpi"><strong>Monthly</strong><span>Business growth review</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="note">
+      <span class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15);color:#fff">Internal Success Definition</span>
+      <h2 style="margin-top:16px">The team should not measure success only by posting content.</h2>
+      <p>Success means building a strong and consistent brand, creating a premium portfolio, improving search visibility, generating qualified enquiries, supporting consultations and site visits, and contributing to actual project closures.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">Concept Modern Living — Internal Digital Marketing & Content Execution Plan</div>
+</footer>
+</body>
+</html>
